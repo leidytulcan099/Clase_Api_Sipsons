@@ -31,8 +31,9 @@ dependencies:
   cupertino_icons: ^1.0.8
   flutter:
     sdk: flutter
+  http: ^1.6.0
   lottie: ^3.3.2
-  meta: ^3.0.0
+  meta: ^1.9.1
 
 dev_dependencies:
 
